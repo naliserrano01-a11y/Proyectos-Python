@@ -1,0 +1,44 @@
+# Nombre del estudiante: Naliana Serrano Padilla
+# Grupo: 213022_171
+# Programa: Ingenieria de Sistemas
+# Código Fuente: autoría propia
+
+# Matriz con las horas trabajadas durante la semana
+recursos = [
+    ["Carlos", 8, 8, 8, 8, 8],
+    ["Laura", 8, 8, 8, 8, 9],
+    ["Andres", 7, 8, 8, 8, 7],
+    ["Diana", 9, 9, 9, 9, 9]
+]
+
+# Funcion para calcular y clasificar las horas
+def calcular_jornada(recurso):
+
+    nombre = recurso[0]
+
+    # Sumar las horas trabajadas de lunes a viernes
+    total_horas = sum(recurso[1:])
+
+    # Clasificar la jornada laboral
+    if total_horas > 40:
+        clasificacion = "Sobretiempo"
+    else:
+        clasificacion = "Horario estandar"
+
+    return nombre, total_horas, clasificacion
+
+
+# Mostrar los resultados
+print("REPORTE DE HORAS TRABAJADAS")
+print("-----------------------------------------")
+
+for recurso in recursos:
+
+    nombre, total, jornada = calcular_jornada(recurso)
+
+    print("Recurso:", nombre)
+    print("Total de horas:", total)
+    print("Clasificacion:", jornada)
+    print("-----------------------------------------")
+
+
